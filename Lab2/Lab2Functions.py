@@ -51,6 +51,6 @@ def Rwave_peaks(ecg, d_ecg, Rwave_peaks_d_ecg, time):
     Rwave = Rwave.astype(np.int64)
     Rwave_t = time[Rwave]
     Rwave_t = Rwave_t.reset_index(drop = True)
-    Rwave_t = Rwave_t.drop(columns = ['index'])
+    #Rwave_t = Rwave_t.drop(columns = ['index'])
    
     return Rwave_t
