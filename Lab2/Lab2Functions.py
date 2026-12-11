@@ -54,3 +54,14 @@ def Rwave_peaks(ecg, d_ecg, Rwave_peaks_d_ecg, time):
     #Rwave_t = Rwave_t.drop(columns = ['index'])
    
     return Rwave_t
+
+# EKG-Datei einlesen
+def read_ECG(path):
+    df = pd.read_csv(path, sep=';', header=0, names=['timestamp_us', 'EKG'])
+    t = (df['timestamp_us'] - df['timestamp_us'].iloc[0]) / 1e6
+    return t, df['EKG']
+
+# Butterworth-Tiefpassfilter (4. Ordnung)
+def lowpass(signal, cutoff, fs):
+    b, a = scipy.signal.butter(4, cutoff, fs=fs)
+    return scipy.signal.filtfilt(b, a, signal)
