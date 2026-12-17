@@ -8,7 +8,7 @@
 void setup() {
   Wire.begin();
   Wire.setClock(400000);
-  Serial.begin(1000000);
+  Serial.begin(500000);
 
   // CONFIG REGISTER layout:
   // Bit15   : OS = don't care in continuous mode
