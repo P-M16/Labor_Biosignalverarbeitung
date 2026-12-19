@@ -1,0 +1,6 @@
+Experiment 2 Gewichter: 3, 5, 10 kg 
+
+Experiment 3 Gewichter: 
+    Lisa: 11kg 
+    Vanessa: 12kg
+    Melanie: 13kg 
